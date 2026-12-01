@@ -210,7 +210,7 @@ function drawSilhouetteLayer(
     const heights = kind === 'cyber' ? [78, 128, 64, 146, 94] : [62, 92, 48, 108, 74];
     const blockW = 32;
     const patternW = heights.length * blockW;
-    const startX = cityOffset - patternW;
+    const startX = (cityOffset % patternW) - patternW;
 
     for (let x = startX; x < w + patternW; x += patternW) {
       for (let i = 0; i < heights.length; i++) {
