@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Bird",
+  "description": "An arcade Flappy Bird game with 60fps canvas physics, procedural Web Audio sound effects, parallax skies, and medal progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
